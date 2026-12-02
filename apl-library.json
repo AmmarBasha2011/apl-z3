@@ -1,0 +1,18 @@
+{
+  "name": "z3",
+  "version": "1.0.0",
+  "title": "مكتبة z3 للغة APL",
+  "description": "محلل القيود والمنطق. كلمات عربية للغة APL تلف حزمة z3.",
+  "entry": "z3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "z3-solver"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "z3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-z3"
+}
